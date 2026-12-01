@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Barbearia Spazio · Pedra Branca, Palhoça</title>
+<meta name="description" content="Barbearia Spazio na Pedra Branca, Palhoça. Nota 4,9 no Google com 336 avaliações. Agende pelo WhatsApp.">
+<meta name="theme-color" content="#0b0a09">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b0a09; --bg2:#13110f; --line:#2a2520; --ink:#f3ede4; --mute:#a39a8e;
+  --gold:#c9a45c; --gold2:#e8cf96; --wa:#25d366;
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Manrope',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg)}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,100% - 32px);margin-inline:auto}
+.eyebrow{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.serif{font-family:var(--serif);font-weight:500}
+.gold{color:var(--gold)}
+::selection{background:var(--gold);color:#000}
+
+/* grão de filme */
+body:after{content:"";position:fixed;inset:-50%;pointer-events:none;z-index:90;opacity:.06;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation:grain 1.2s steps(6) infinite}
+@keyframes grain{0%{transform:translate(0,0)}33%{transform:translate(-3%,2%)}66%{transform:translate(2%,-3%)}100%{transform:translate(0,0)}}
+
+/* preloader */
+#loader{position:fixed;inset:0;z-index:100;background:var(--bg);display:grid;place-items:center}
+#loader .logo{font-family:var(--serif);font-size:clamp(44px,9vw,96px);letter-spacing:.18em;display:flex;overflow:hidden}
+#loader .logo span{display:inline-block;transform:translateY(110%)}
+#loader .bar{position:absolute;left:50%;bottom:18vh;width:160px;height:1px;background:var(--line);transform:translateX(-50%);overflow:hidden}
+#loader .bar i{position:absolute;inset:0;background:var(--gold);transform:scaleX(0);transform-origin:left}
+
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .4s,backdrop-filter .4s}
+nav.solid{background:rgba(11,10,9,.72);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+nav .brand{font-family:var(--serif);font-size:24px;letter-spacing:.2em}
+nav .brand small{display:block;font-family:var(--sans);font-size:9px;letter-spacing:.42em;color:var(--gold);margin-top:-2px}
+nav .links{display:flex;gap:28px;font-size:14px;color:var(--mute)}
+nav .links a:hover{color:var(--ink)}
+@media (max-width:760px){nav .links{display:none}}
+
+.btn{position:relative;display:inline-flex;align-items:center;gap:12px;padding:16px 26px;border-radius:999px;font-weight:700;font-size:15px;overflow:hidden;isolation:isolate;will-change:transform}
+.btn-gold{background:var(--gold);color:#120f0a}
+.btn-gold:before{content:"";position:absolute;inset:0;background:var(--gold2);transform:translateY(101%);transition:transform .45s cubic-bezier(.7,0,.2,1);z-index:-1;border-radius:inherit}
+.btn-gold:hover:before{transform:none}
+.btn-line{border:1px solid rgba(243,237,228,.3);color:var(--ink)}
+.btn-line:hover{border-color:var(--gold);color:var(--gold2)}
+.btn svg{width:18px;height:18px}
+nav .btn{padding:11px 18px;font-size:13px}
+
+/* hero */
+#hero{position:relative;height:100svh;min-height:620px;overflow:hidden;display:flex;align-items:flex-end}
+#hero .bg{position:absolute;inset:-8% 0 0 0;background:url(img/hero.jpg) center/cover;transform:scale(1.18);will-change:transform}
+#hero:before{content:"";position:absolute;inset:0;z-index:1;background:
+  linear-gradient(180deg,rgba(11,10,9,.55) 0%,rgba(11,10,9,.15) 35%,rgba(11,10,9,.7) 75%,var(--bg) 100%),
+  radial-gradient(ellipse at 30% 60%,transparent 30%,rgba(11,10,9,.55) 100%)}
+#hero .content{position:relative;z-index:2;padding-bottom:9vh}
+#hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(58px,13vw,168px);line-height:.88;letter-spacing:-.01em;margin:18px 0 22px}
+#hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+#hero h1 .ln span{display:inline-block;transform:translateY(105%)}
+#hero h1 em{font-style:italic;color:var(--gold2)}
+#hero p.lead{max-width:470px;color:#d9d0c3;font-size:clamp(16px,2vw,19px);line-height:1.55}
+#hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.rating{display:inline-flex;align-items:center;gap:12px;padding:9px 16px 9px 10px;border:1px solid rgba(201,164,92,.35);border-radius:999px;background:rgba(11,10,9,.45);backdrop-filter:blur(8px);font-size:13px}
+.rating b{font-size:15px}
+.rating .g{width:26px;height:26px;border-radius:50%;background:#fff;display:grid;place-items:center}
+.stars{color:var(--gold);letter-spacing:2px}
+.scroll-hint{position:absolute;right:16px;bottom:9vh;z-index:2;writing-mode:vertical-rl;font-size:11px;letter-spacing:.35em;color:var(--mute);display:flex;align-items:center;gap:14px}
+.scroll-hint i{width:1px;height:70px;background:linear-gradient(var(--gold),transparent);animation:drip 2s infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+@media (max-width:760px){.scroll-hint{display:none}}
+
+/* marquee */
+.marquee{border-block:1px solid var(--line);padding:22px 0;overflow:hidden;white-space:nowrap;background:var(--bg2)}
+.marquee .track{display:inline-flex;gap:46px;font-family:var(--serif);font-size:clamp(26px,4vw,44px);font-style:italic;color:#cfc6b8;will-change:transform}
+.marquee .track span:nth-child(even){color:var(--gold);font-style:normal}
+
+section{position:relative}
+.pad{padding:clamp(90px,14vw,170px) 0}
+
+/* sobre */
+#sobre .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,6vw,90px);align-items:center}
+@media (max-width:860px){#sobre .grid{grid-template-columns:1fr}}
+.big{font-family:var(--serif);font-size:clamp(34px,5.2vw,64px);line-height:1.08;margin:20px 0 26px}
+.big .w{display:inline-block;opacity:.14}
+.txt{color:var(--mute);font-size:17px;line-height:1.75;max-width:520px}
+.frame{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:4px}
+.frame img{width:100%;height:118%;object-fit:cover;will-change:transform}
+.frame .tag{position:absolute;left:14px;bottom:14px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:rgba(243,237,228,.55)}
+.reveal-mask{clip-path:inset(100% 0 0 0)}
+
+/* serviços */
+#servicos .head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:52px}
+.list .item{display:grid;grid-template-columns:64px 1fr auto;align-items:center;gap:20px;padding:30px 0;border-top:1px solid var(--line);position:relative;cursor:pointer}
+.list .item:last-child{border-bottom:1px solid var(--line)}
+.list .item:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(201,164,92,.10),transparent);transform:scaleX(0);transform-origin:left;transition:transform .6s cubic-bezier(.7,0,.2,1)}
+.list .item:hover:before{transform:scaleX(1)}
+.list .n{font-family:var(--serif);color:var(--gold);font-size:22px}
+.list h3{font-family:var(--serif);font-weight:500;font-size:clamp(28px,4vw,46px);transition:transform .5s cubic-bezier(.7,0,.2,1)}
+.list .item:hover h3{transform:translateX(14px)}
+.list p{color:var(--mute);font-size:14px;margin-top:6px}
+.list .arrow{width:48px;height:48px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;transition:all .4s}
+.list .item:hover .arrow{background:var(--gold);border-color:var(--gold);color:#000;transform:rotate(-45deg)}
+.note{margin-top:22px;color:var(--mute);font-size:14px}
+
+/* números */
+#numeros{background:var(--bg2);border-block:1px solid var(--line)}
+#numeros .grid{display:grid;grid-template-columns:repeat(3,1fr)}
+#numeros .cell{padding:64px 20px;text-align:center;border-left:1px solid var(--line)}
+#numeros .cell:first-child{border-left:0}
+#numeros .v{font-family:var(--serif);font-size:clamp(56px,8vw,104px);line-height:1;color:var(--gold2)}
+#numeros .l{margin-top:12px;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--mute)}
+@media (max-width:700px){#numeros .grid{grid-template-columns:1fr}#numeros .cell{border-left:0;border-top:1px solid var(--line);padding:44px 20px}#numeros .cell:first-child{border-top:0}}
+
+/* galeria horizontal */
+#galeria{overflow:hidden}
+#galeria .pinbox{height:100svh;display:flex;flex-direction:column;justify-content:center}
+#galeria .rail{display:flex;gap:28px;padding-left:max(16px,calc((100vw - 1180px)/2));will-change:transform}
+#galeria .card{flex:0 0 auto;width:min(420px,76vw);aspect-ratio:4/5;position:relative;overflow:hidden;border-radius:4px}
+#galeria .card img{width:100%;height:100%;object-fit:cover;transform:scale(1.15)}
+#galeria .card .cap{position:absolute;left:18px;bottom:16px;right:18px;display:flex;justify-content:space-between;align-items:end}
+#galeria .card .cap b{font-family:var(--serif);font-weight:500;font-size:30px}
+#galeria .card .cap span{font-size:10px;letter-spacing:.2em;color:rgba(243,237,228,.6);text-transform:uppercase}
+#galeria .card:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(0,0,0,.65))}
+#galeria .card .cap{z-index:2}
+#galeria .intro{flex:0 0 auto;width:min(380px,80vw);display:flex;flex-direction:column;justify-content:center;padding-right:30px}
+
+/* horários + local */
+#visita .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px)}
+@media (max-width:860px){#visita .grid{grid-template-columns:1fr}}
+.hours{margin-top:30px}
+.hours li{list-style:none;display:flex;justify-content:space-between;padding:15px 0;border-bottom:1px solid var(--line);color:var(--mute);font-size:16px}
+.hours li.today{color:var(--ink)}
+.hours li.today span:first-child:after{content:"hoje";margin-left:10px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#000;background:var(--gold);padding:3px 7px;border-radius:99px;vertical-align:2px}
+.status{display:inline-flex;align-items:center;gap:10px;margin-top:22px;font-weight:700;font-size:14px}
+.status i{width:9px;height:9px;border-radius:50%;background:#e5534b;box-shadow:0 0 0 0 rgba(229,83,75,.6)}
+.status.open i{background:var(--wa);animation:ping 1.8s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}100%{box-shadow:0 0 0 14px rgba(37,211,102,0)}}
+.map{position:relative;border-radius:4px;overflow:hidden;min-height:380px;border:1px solid var(--line)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(1) invert(.92) contrast(.9) sepia(.25)}
+.addr{margin-top:18px;color:var(--mute);line-height:1.6}
+
+/* CTA final */
+#final{text-align:center;overflow:hidden}
+#final h2{font-family:var(--serif);font-weight:500;font-size:clamp(50px,11vw,150px);line-height:.92}
+#final h2 em{color:var(--gold2)}
+#final p{color:var(--mute);margin:24px auto 36px;max-width:440px;font-size:17px;line-height:1.6}
+.ring{position:absolute;left:50%;top:50%;width:min(900px,140vw);aspect-ratio:1;border:1px solid rgba(201,164,92,.16);border-radius:50%;transform:translate(-50%,-50%);pointer-events:none}
+.ring.r2{width:min(640px,100vw)} .ring.r3{width:min(1160px,180vw)}
+
+footer{border-top:1px solid var(--line);padding:34px 0 110px;color:var(--mute);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+/* whatsapp flutuante */
+.wa{position:fixed;right:18px;bottom:18px;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 10px 30px rgba(37,211,102,.35);transform:scale(0)}
+.wa svg{width:30px;height:30px;fill:#fff}
+.wa:before{content:"";position:absolute;inset:0;border-radius:50%;animation:ping 2.2s infinite}
+
+/* faixa de prévia */
+.demo{position:fixed;left:16px;bottom:18px;z-index:60;font-size:11px;padding:8px 12px;border-radius:99px;background:rgba(19,17,15,.9);border:1px solid var(--line);color:var(--mute);max-width:calc(100% - 110px)}
+.demo b{color:var(--gold)}
+
+/* cursor */
+.cursor{position:fixed;left:0;top:0;width:38px;height:38px;border:1px solid var(--gold);border-radius:50%;pointer-events:none;z-index:95;transform:translate(-50%,-50%);transition:width .3s,height .3s,background .3s;mix-blend-mode:difference}
+.cursor.big{width:84px;height:84px;background:rgba(201,164,92,.15)}
+@media (hover:none){.cursor{display:none}}
+
+@media (prefers-reduced-motion:reduce){
+  #loader{display:none}
+  #hero h1 .ln span,#loader .logo span{transform:none}
+  .big .w{opacity:1}
+  .reveal-mask{clip-path:none}
+  .wa{transform:none}
+}
+</style>
+</head>
+<body>
+
+<div id="loader" aria-hidden="true">
+  <div class="logo"><span>S</span><span>P</span><span>A</span><span>Z</span><span>I</span><span>O</span></div>
+  <div class="bar"><i></i></div>
+</div>
+<div class="cursor" aria-hidden="true"></div>
+
+<nav id="nav">
+  <div class="wrap">
+    <a href="#hero" class="brand">SPAZIO<small>BARBEARIA</small></a>
+    <div class="links"><a href="#sobre">A casa</a><a href="#servicos">Serviços</a><a href="#galeria">Galeria</a><a href="#visita">Visite</a></div>
+    <a class="btn btn-gold wa-link" href="#" data-magnetic>Agendar</a>
+  </div>
+</nav>
+
+<header id="hero">
+  <div class="bg"></div>
+  <div class="wrap content">
+    <a class="rating" href="https://www.google.com/maps/place/Barbearia+Spazio/data=!4m7!3m6!1s0x952735f1211b5bfd:0x92dffb5f07efb579!8m2!3d-27.6260696!4d-48.6759245!16s%2Fg%2F11pkdtg634!19sChIJ_VsbIfE1J5URebXvB1_735I" target="_blank" rel="noopener">
+      <span class="g"><svg width="15" height="15" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9 3.6l6.7-6.7C35.6 2.4 30.2 0 24 0 14.6 0 6.6 5.4 2.6 13.3l7.8 6C12.3 13.6 17.6 9.5 24 9.5z"/><path fill="#4285F4" d="M46.1 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.4c-.5 2.9-2.2 5.3-4.6 6.9l7.5 5.8c4.4-4 6.8-10 6.8-17.2z"/><path fill="#FBBC05" d="M10.4 28.7c-.5-1.4-.8-3-.8-4.7s.3-3.2.8-4.7l-7.8-6C1 16.6 0 20.2 0 24s1 7.4 2.6 10.7l7.8-6z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.8-5.8l-7.5-5.8c-2.1 1.4-4.9 2.3-8.3 2.3-6.4 0-11.8-4.3-13.6-10l-7.8 6C6.6 42.6 14.6 48 24 48z"/></svg></span>
+      <b><span data-count="4.9" data-dec="1">0,0</span></b><span class="stars">★★★★★</span><span><span data-count="336">0</span> avaliações</span>
+    </a>
+    <h1><span class="ln"><span>Barbearia</span></span><span class="ln"><span><em>Spazio</em></span></span></h1>
+    <p class="lead">Corte e barba com hora marcada, no coração da Pedra Branca. Você chega, senta e sai do jeito que queria.</p>
+    <div class="ctas">
+      <a class="btn btn-gold wa-link" href="#" data-magnetic><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.1.3.7 1.1 1.5 1.8 1 .9 1.8 1.2 2.1 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.5z"/></svg>Agendar pelo WhatsApp</a>
+      <a class="btn btn-line" href="#servicos">Ver serviços</a>
+    </div>
+  </div>
+  <div class="scroll-hint">ROLE<i></i></div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div class="track">
+  <span>Corte</span><span>✦</span><span>Barba</span><span>✦</span><span>Degradê</span><span>✦</span><span>Navalha</span><span>✦</span><span>Acabamento</span><span>✦</span><span>Hora marcada</span><span>✦</span>
+  <span>Corte</span><span>✦</span><span>Barba</span><span>✦</span><span>Degradê</span><span>✦</span><span>Navalha</span><span>✦</span><span>Acabamento</span><span>✦</span><span>Hora marcada</span><span>✦</span>
+</div></div>
+
+<section id="sobre" class="pad">
+  <div class="wrap grid">
+    <div>
+      <div class="eyebrow">A casa</div>
+      <p class="big" id="manifesto">Aqui o corte não é pressa. É o seu tempo, a sua conversa e o acabamento que só quem faz com cuidado entrega.</p>
+      <p class="txt">336 clientes já deixaram a sua nota no Google, e a média é 4,9 de 5. É esse padrão que espera por você na Av. Pedra Branca: ambiente confortável, profissionais atentos e horário respeitado.</p>
+    </div>
+    <div class="frame reveal-mask" id="sobreFrame"><img src="img/corte.jpg" alt="Barbeiro fazendo um degradê"><span class="tag">imagem ilustrativa</span></div>
+  </div>
+</section>
+
+<section id="servicos" class="pad" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="eyebrow">Serviços</div><p class="big" style="margin-bottom:0">O que fazemos <em class="gold">bem</em>.</p></div>
+      <a class="btn btn-line wa-link" href="#">Consultar valores</a>
+    </div>
+    <div class="list">
+      <a class="item wa-link" href="#" data-servico="corte"><span class="n">01</span><div><h3>Corte</h3><p>Clássico, social ou degradê, do jeito que combina com você.</p></div><span class="arrow">→</span></a>
+      <a class="item wa-link" href="#" data-servico="barba"><span class="n">02</span><div><h3>Barba</h3><p>Desenho, alinhamento e acabamento na navalha.</p></div><span class="arrow">→</span></a>
+      <a class="item wa-link" href="#" data-servico="corte e barba"><span class="n">03</span><div><h3>Corte + Barba</h3><p>O combo completo para sair pronto.</p></div><span class="arrow">→</span></a>
+      <a class="item wa-link" href="#" data-servico="acabamento"><span class="n">04</span><div><h3>Acabamento</h3><p>Pezinho e contorno entre um corte e outro.</p></div><span class="arrow">→</span></a>
+    </div>
+    <p class="note">Toque em um serviço e fale direto com a barbearia no WhatsApp.</p>
+  </div>
+</section>
+
+<section id="numeros">
+  <div class="wrap grid">
+    <div class="cell"><div class="v"><span data-count="4.9" data-dec="1">0,0</span></div><div class="l">Nota no Google</div></div>
+    <div class="cell"><div class="v"><span data-count="336">0</span></div><div class="l">Avaliações</div></div>
+    <div class="cell"><div class="v"><span data-count="6">0</span></div><div class="l">Dias por semana</div></div>
+  </div>
+</section>
+
+<section id="galeria">
+  <div class="pinbox">
+    <div class="rail">
+      <div class="intro"><div class="eyebrow">Galeria</div><p class="big">Detalhe é o que separa um corte de um <em class="gold">bom</em> corte.</p><p class="txt" style="font-size:13px">Imagens ilustrativas. No site final entram as fotos da própria Spazio.</p></div>
+      <div class="card"><img src="img/hero.jpg" alt="Ambiente da barbearia"><div class="cap"><b>Ambiente</b><span>ilustrativa</span></div></div>
+      <div class="card"><img src="img/corte.jpg" alt="Corte degradê"><div class="cap"><b>Degradê</b><span>ilustrativa</span></div></div>
+      <div class="card"><img src="img/barba.jpg" alt="Barba na navalha"><div class="cap"><b>Barba</b><span>ilustrativa</span></div></div>
+      <div class="card"><img src="img/ferramentas.jpg" alt="Ferramentas de barbeiro"><div class="cap"><b>Ofício</b><span>ilustrativa</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="visita" class="pad">
+  <div class="wrap grid">
+    <div>
+      <div class="eyebrow">Visite</div>
+      <p class="big" style="margin-bottom:0">Horários</p>
+      <div class="status" id="status"><i></i><span>…</span></div>
+      <ul class="hours" id="hours"></ul>
+    </div>
+    <div>
+      <div class="map"><iframe loading="lazy" title="Mapa da Barbearia Spazio" src="https://www.google.com/maps?q=Barbearia%20Spazio%2C%20Av.%20Pedra%20Branca%2C%20303%2C%20Palho%C3%A7a%20-%20SC&output=embed"></iframe></div>
+      <p class="addr">Av. Pedra Branca, 303, sala 03<br>Pedra Branca, Palhoça - SC, 88137-270</p>
+      <a class="btn btn-line" style="margin-top:18px" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Barbearia%20Spazio%2C%20Av.%20Pedra%20Branca%2C%20303%2C%20Palho%C3%A7a">Como chegar</a>
+    </div>
+  </div>
+</section>
+
+<section id="final" class="pad">
+  <div class="ring"></div><div class="ring r2"></div><div class="ring r3"></div>
+  <div class="wrap" style="position:relative">
+    <div class="eyebrow">Hora marcada</div>
+    <h2 style="margin-top:18px">Seu próximo<br>corte é <em>aqui</em>.</h2>
+    <p>Escolha o horário pelo WhatsApp e chegue na hora certa, sem fila.</p>
+    <a class="btn btn-gold wa-link" href="#" data-magnetic>Agendar agora</a>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>© Barbearia Spazio · Palhoça, SC</span><span>Pedra Branca · (48) 99146-9518</span></div></footer>
+
+<a class="wa wa-link" href="#" aria-label="Agendar pelo WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.1.3.7 1.1 1.5 1.8 1 .9 1.8 1.2 2.1 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.5z"/></svg></a>
+<div class="demo">Prévia feita por <b>Arthur</b> · demonstração</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+const FONE='5548991469518';
+document.querySelectorAll('.wa-link').forEach(a=>{
+  const s=a.dataset.servico;
+  const msg=s?`Olá! Vi o site da Spazio e quero agendar ${s}.`:'Olá! Vi o site da Spazio e quero agendar um horário.';
+  a.href=`https://wa.me/${FONE}?text=${encodeURIComponent(msg)}`; a.target='_blank'; a.rel='noopener';
+});
+
+// horários reais (Google Maps)
+const H=[['Domingo',null],['Segunda','09:00','20:00'],['Terça','09:00','20:00'],['Quarta','09:00','20:00'],['Quinta','09:00','20:00'],['Sexta','09:00','21:00'],['Sábado','09:00','17:00']];
+const now=new Date(), d=now.getDay(), ul=document.getElementById('hours');
+[1,2,3,4,5,6,0].forEach(i=>{const [n,a,b]=H[i];const li=document.createElement('li');if(i===d)li.className='today';li.innerHTML=`<span>${n}</span><span>${a?a+' – '+b:'Fechado'}</span>`;ul.appendChild(li);});
+(function(){const [,a,b]=H[d];const st=document.getElementById('status');const m=now.getHours()*60+now.getMinutes();const toM=t=>+t.slice(0,2)*60+ +t.slice(3);
+  if(a&&m>=toM(a)&&m<toM(b)){st.classList.add('open');st.lastElementChild.textContent=`Aberto agora · fecha às ${b}`}
+  else{let k=d,txt='';for(let j=1;j<=7;j++){k=(d+j)%7;if(H[k][1]){txt=(j===1?'amanhã':H[k][0].toLowerCase())+' às '+H[k][1];break}} if(a&&m<toM(a))txt='hoje às '+a; st.lastElementChild.textContent='Fechado agora · abre '+txt}
+})();
+
+const navEl=document.getElementById('nav');const navUpd=()=>navEl.classList.toggle('solid',scrollY>60);addEventListener('scroll',navUpd,{passive:true});navUpd();
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches && !location.search.includes('motion');
+if(reduce){document.getElementById('loader').style.display='none';document.querySelector('.wa').style.transform='none';}
+const fmt=(v,dec)=>dec?v.toFixed(dec).replace('.',','):Math.round(v).toString();
+function count(el){const to=+el.dataset.count,dec=+(el.dataset.dec||0),o={v:0};gsap.to(o,{v:to,duration:2,ease:'power3.out',onUpdate:()=>el.textContent=fmt(o.v,dec)})}
+
+if(reduce||!window.gsap){document.querySelectorAll('[data-count]').forEach(e=>e.textContent=fmt(+e.dataset.count,+(e.dataset.dec||0)));}
+else{
+gsap.registerPlugin(ScrollTrigger);
+const lenis=new Lenis({lerp:.09});
+lenis.on('scroll',ScrollTrigger.update);
+gsap.ticker.add(t=>lenis.raf(t*1000)); gsap.ticker.lagSmoothing(0);
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const id=a.getAttribute('href');if(id.length>1){e.preventDefault();lenis.scrollTo(id,{offset:-60})}}));
+
+// preloader -> hero
+const tl=gsap.timeline();
+tl.to('#loader .logo span',{y:0,duration:.8,ease:'expo.out',stagger:.06})
+  .to('#loader .bar i',{scaleX:1,duration:.9,ease:'power2.inOut'},'<.1')
+  .to('#loader .logo span',{y:'-110%',duration:.55,ease:'power3.in',stagger:.04},'+=.15')
+  .to('#loader',{clipPath:'inset(0 0 100% 0)',duration:.9,ease:'expo.inOut'},'-=.25')
+  .set('#loader',{display:'none'})
+  .to('#hero .bg',{scale:1.04,duration:2.4,ease:'expo.out'},'-=.75')
+  .to('#hero h1 .ln span',{y:0,duration:1.1,ease:'expo.out',stagger:.12},'<.15')
+  .from('#hero .rating',{y:20,opacity:0,duration:.8,ease:'expo.out',onStart:()=>document.querySelectorAll('#hero [data-count]').forEach(count)},'<.2')
+  .from('#hero .lead, #hero .ctas',{y:26,opacity:0,duration:.9,ease:'expo.out',stagger:.1},'<.15')
+  .from('#nav',{y:-80,opacity:0,duration:.8,ease:'expo.out'},'<')
+  .to('.wa',{scale:1,duration:.7,ease:'back.out(2)'},'<.3');
+
+// parallax do hero
+gsap.to('#hero .bg',{yPercent:18,ease:'none',scrollTrigger:{trigger:'#hero',start:'top top',end:'bottom top',scrub:true}});
+gsap.to('#hero .content',{yPercent:-25,opacity:.15,ease:'none',scrollTrigger:{trigger:'#hero',start:'top top',end:'bottom top',scrub:true}});
+
+// marquee com velocidade do scroll
+const tr=document.querySelector('.marquee .track');let x=0,v=1;
+lenis.on('scroll',e=>{v=1+Math.min(Math.abs(e.velocity)*.25,8)});
+gsap.ticker.add(()=>{x-=v*.6;const w=tr.scrollWidth/2;if(-x>=w)x+=w;tr.style.transform=`translateX(${x}px)`;v+=(1-v)*.05});
+
+// manifesto palavra a palavra
+const man=document.getElementById('manifesto');man.innerHTML=man.textContent.split(' ').map(w=>`<span class="w">${w}</span>`).join(' ');
+gsap.to('#manifesto .w',{opacity:1,stagger:.08,ease:'none',scrollTrigger:{trigger:'#manifesto',start:'top 80%',end:'bottom 45%',scrub:true}});
+document.querySelectorAll('.big:not(#manifesto)').forEach(el=>gsap.from(el,{y:50,opacity:0,duration:1.1,ease:'expo.out',scrollTrigger:{trigger:el,start:'top 85%'}}));
+
+// imagem com máscara + parallax interno
+gsap.to('#sobreFrame',{clipPath:'inset(0% 0 0 0)',duration:1.4,ease:'expo.inOut',scrollTrigger:{trigger:'#sobreFrame',start:'top 80%'}});
+gsap.fromTo('#sobreFrame img',{yPercent:-8},{yPercent:0,ease:'none',scrollTrigger:{trigger:'#sobreFrame',start:'top bottom',end:'bottom top',scrub:true}});
+
+// lista de serviços
+gsap.from('.list .item',{y:60,opacity:0,duration:1,ease:'expo.out',stagger:.1,scrollTrigger:{trigger:'.list',start:'top 80%'}});
+
+// números
+document.querySelectorAll('#numeros [data-count]').forEach(el=>ScrollTrigger.create({trigger:el,start:'top 85%',once:true,onEnter:()=>count(el)}));
+gsap.from('#numeros .cell',{y:40,opacity:0,duration:1,ease:'expo.out',stagger:.12,scrollTrigger:{trigger:'#numeros',start:'top 80%'}});
+
+// galeria horizontal fixa
+const rail=document.querySelector('#galeria .rail');
+const dist=()=>rail.scrollWidth-innerWidth+32;
+gsap.to(rail,{x:()=>-dist(),ease:'none',scrollTrigger:{trigger:'#galeria',pin:'.pinbox',start:'top top',end:()=>'+='+dist(),scrub:1,invalidateOnRefresh:true}});
+gsap.utils.toArray('#galeria .card img').forEach(img=>gsap.to(img,{scale:1,ease:'none',scrollTrigger:{trigger:'#galeria',start:'top top',end:()=>'+='+dist(),scrub:true}}));
+
+// horários
+gsap.from('.hours li',{x:-30,opacity:0,duration:.8,ease:'expo.out',stagger:.06,scrollTrigger:{trigger:'.hours',start:'top 85%'}});
+gsap.from('.map',{clipPath:'inset(0 0 0 100%)',duration:1.4,ease:'expo.inOut',scrollTrigger:{trigger:'.map',start:'top 80%'}});
+
+// CTA final
+gsap.from('#final h2',{scale:.85,opacity:0,duration:1.3,ease:'expo.out',scrollTrigger:{trigger:'#final',start:'top 75%'}});
+gsap.utils.toArray('.ring').forEach((r,i)=>gsap.fromTo(r,{scale:.6,opacity:0},{scale:1,opacity:1,ease:'none',scrollTrigger:{trigger:'#final',start:'top bottom',end:'center center',scrub:true}}));
+
+// botões magnéticos + cursor
+const cur=document.querySelector('.cursor');
+addEventListener('mousemove',e=>gsap.to(cur,{x:e.clientX,y:e.clientY,duration:.25,ease:'power3.out'}));
+document.querySelectorAll('a,.item').forEach(el=>{el.addEventListener('mouseenter',()=>cur.classList.add('big'));el.addEventListener('mouseleave',()=>cur.classList.remove('big'))});
+document.querySelectorAll('[data-magnetic]').forEach(b=>{
+  b.addEventListener('mousemove',e=>{const r=b.getBoundingClientRect();gsap.to(b,{x:(e.clientX-r.left-r.width/2)*.3,y:(e.clientY-r.top-r.height/2)*.4,duration:.4,ease:'power3.out'})});
+  b.addEventListener('mouseleave',()=>gsap.to(b,{x:0,y:0,duration:.7,ease:'elastic.out(1,.4)'}));
+});
+}
+</script>
+</body>
+</html>
