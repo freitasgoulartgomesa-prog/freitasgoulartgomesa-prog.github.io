@@ -4,273 +4,320 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Barbearia Spazio · Pedra Branca, Palhoça</title>
-<meta name="description" content="Barbearia Spazio na Pedra Branca, Palhoça. Nota 4,9 no Google com 336 avaliações. Agende pelo WhatsApp.">
-<meta name="theme-color" content="#0b0a09">
+<title>Spazio · Barbearia e Visagismo · Pedra Branca, Palhoça</title>
+<meta name="description" content="Barbearia Spazio Visagismo na Pedra Branca, Palhoça. Nota 4,9 no Google com 336 avaliações. Agende online.">
+<meta name="theme-color" content="#f1ece7">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#0b0a09; --bg2:#13110f; --line:#2a2520; --ink:#f3ede4; --mute:#a39a8e;
-  --gold:#c9a45c; --gold2:#e8cf96; --wa:#25d366;
-  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Manrope',system-ui,sans-serif;
+  --bg:#f1ece7; --bg2:#e8e0d7; --card:#f7f3ef; --ink:#121110; --ink2:#2a2724; --mute:#6f665d; --line:rgba(18,17,16,.13);
+  --cognac:#9a5a32; --cognac2:#b8743f; --wood:#c9a27c; --leaf:#3c5442; --wa:#25d366;
+  --disp:'Jost',system-ui,sans-serif; --sans:'Manrope',system-ui,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{background:var(--bg)}
 body{background:var(--bg);color:var(--ink);font-family:var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
-.wrap{width:min(1180px,100% - 32px);margin-inline:auto}
-.eyebrow{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font-weight:700}
-.serif{font-family:var(--serif);font-weight:500}
-.gold{color:var(--gold)}
-::selection{background:var(--gold);color:#000}
+.wrap{width:min(1200px,100% - 32px);margin-inline:auto}
+.eyebrow{font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--cognac);font-weight:700}
+::selection{background:var(--cognac);color:#fff}
+section{position:relative}
+.pad{padding:clamp(90px,13vw,160px) 0}
 
-/* grão de filme */
-body:after{content:"";position:fixed;inset:-50%;pointer-events:none;z-index:90;opacity:.06;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-  animation:grain 1.2s steps(6) infinite}
-@keyframes grain{0%{transform:translate(0,0)}33%{transform:translate(-3%,2%)}66%{transform:translate(2%,-3%)}100%{transform:translate(0,0)}}
+/* a logo da Spazio: traço vertical + SPAZIO */
+.logo{display:inline-flex;align-items:center;gap:.42em;font-family:var(--disp);font-weight:400;letter-spacing:.08em;line-height:1}
+.logo i{display:block;width:max(1.5px,.06em);height:1.55em;background:currentColor}
 
-/* preloader */
+/* textura de papel */
+body:after{content:"";position:fixed;inset:-50%;pointer-events:none;z-index:90;opacity:.05;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* abertura */
 #loader{position:fixed;inset:0;z-index:100;background:var(--bg);display:grid;place-items:center}
-#loader .logo{font-family:var(--serif);font-size:clamp(44px,9vw,96px);letter-spacing:.18em;display:flex;overflow:hidden}
-#loader .logo span{display:inline-block;transform:translateY(110%)}
-#loader .bar{position:absolute;left:50%;bottom:18vh;width:160px;height:1px;background:var(--line);transform:translateX(-50%);overflow:hidden}
-#loader .bar i{position:absolute;inset:0;background:var(--gold);transform:scaleX(0);transform-origin:left}
+#loader .logo{font-size:clamp(42px,9vw,92px)}
+#loader .logo i{transform:scaleY(0);transform-origin:center}
+#loader .clip{overflow:hidden;display:block}
+#loader .clip span{display:inline-block;transform:translateX(-105%)}
 
 /* nav */
-nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .4s,backdrop-filter .4s}
-nav.solid{background:rgba(11,10,9,.72);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
-nav .brand{font-family:var(--serif);font-size:24px;letter-spacing:.2em}
-nav .brand small{display:block;font-family:var(--sans);font-size:9px;letter-spacing:.42em;color:var(--gold);margin-top:-2px}
-nav .links{display:flex;gap:28px;font-size:14px;color:var(--mute)}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .4s,box-shadow .4s}
+nav.solid{background:rgba(241,236,231,.82);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+nav .logo{font-size:24px}
+nav .links{display:flex;gap:30px;font-size:14px;color:var(--mute)}
 nav .links a:hover{color:var(--ink)}
-@media (max-width:760px){nav .links{display:none}}
+@media (max-width:820px){nav .links{display:none}}
 
-.btn{position:relative;display:inline-flex;align-items:center;gap:12px;padding:16px 26px;border-radius:999px;font-weight:700;font-size:15px;overflow:hidden;isolation:isolate;will-change:transform}
-.btn-gold{background:var(--gold);color:#120f0a}
-.btn-gold:before{content:"";position:absolute;inset:0;background:var(--gold2);transform:translateY(101%);transition:transform .45s cubic-bezier(.7,0,.2,1);z-index:-1;border-radius:inherit}
-.btn-gold:hover:before{transform:none}
-.btn-line{border:1px solid rgba(243,237,228,.3);color:var(--ink)}
-.btn-line:hover{border-color:var(--gold);color:var(--gold2)}
-.btn svg{width:18px;height:18px}
+.btn{position:relative;display:inline-flex;align-items:center;gap:10px;padding:16px 26px;border-radius:999px;font-weight:700;font-size:15px;overflow:hidden;isolation:isolate;will-change:transform;white-space:nowrap}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-ink{background:var(--ink);color:var(--bg)}
+.btn-ink:before{content:"";position:absolute;inset:0;background:var(--cognac);transform:translateY(101%);transition:transform .45s cubic-bezier(.7,0,.2,1);z-index:-1;border-radius:inherit}
+.btn-ink:hover:before{transform:none}
+.btn-line{border:1px solid var(--ink);color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--bg)}
 nav .btn{padding:11px 18px;font-size:13px}
 
 /* hero */
-#hero{position:relative;height:100svh;min-height:620px;overflow:hidden;display:flex;align-items:flex-end}
-#hero .bg{position:absolute;inset:-8% 0 0 0;background:url(img/hero.jpg) center/cover;transform:scale(1.18);will-change:transform}
-#hero:before{content:"";position:absolute;inset:0;z-index:1;background:
-  linear-gradient(180deg,rgba(11,10,9,.55) 0%,rgba(11,10,9,.15) 35%,rgba(11,10,9,.7) 75%,var(--bg) 100%),
-  radial-gradient(ellipse at 30% 60%,transparent 30%,rgba(11,10,9,.55) 100%)}
-#hero .content{position:relative;z-index:2;padding-bottom:9vh}
-#hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(58px,13vw,168px);line-height:.88;letter-spacing:-.01em;margin:18px 0 22px}
-#hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
-#hero h1 .ln span{display:inline-block;transform:translateY(105%)}
-#hero h1 em{font-style:italic;color:var(--gold2)}
-#hero p.lead{max-width:470px;color:#d9d0c3;font-size:clamp(16px,2vw,19px);line-height:1.55}
+#hero{min-height:100svh;display:grid;grid-template-columns:1.02fr .98fr;align-items:stretch}
+#hero .txt{display:flex;flex-direction:column;justify-content:flex-end;padding:120px clamp(16px,5vw,72px) 9vh max(16px,calc((100vw - 1200px)/2))}
+#hero .brand{font-size:clamp(64px,10.5vw,150px);margin:22px 0 26px}
+#hero .brand i{height:1.25em}
+#hero .brand .clip{overflow:hidden;display:block;padding:.04em 0}
+#hero .brand .clip span{display:inline-block;transform:translateY(105%)}
+#hero h1{font-family:var(--disp);font-weight:300;font-size:clamp(24px,2.6vw,34px);line-height:1.25;max-width:480px}
+#hero h1 b{font-weight:500;color:var(--cognac)}
 #hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.rating{display:inline-flex;align-items:center;gap:12px;padding:9px 16px 9px 10px;border:1px solid rgba(201,164,92,.35);border-radius:999px;background:rgba(11,10,9,.45);backdrop-filter:blur(8px);font-size:13px}
-.rating b{font-size:15px}
-.rating .g{width:26px;height:26px;border-radius:50%;background:#fff;display:grid;place-items:center}
-.stars{color:var(--gold);letter-spacing:2px}
-.scroll-hint{position:absolute;right:16px;bottom:9vh;z-index:2;writing-mode:vertical-rl;font-size:11px;letter-spacing:.35em;color:var(--mute);display:flex;align-items:center;gap:14px}
-.scroll-hint i{width:1px;height:70px;background:linear-gradient(var(--gold),transparent);animation:drip 2s infinite}
-@keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
-@media (max-width:760px){.scroll-hint{display:none}}
+.rating{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;padding:8px 15px 8px 9px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:13px;color:var(--ink2)}
+.rating b{font-size:15px;color:var(--ink)}
+.rating .g{width:24px;height:24px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 0 0 1px var(--line)}
+.stars{color:var(--cognac2);letter-spacing:2px}
+#hero .pic{position:relative;overflow:hidden;clip-path:inset(0 0 0 0)}
+#hero .pic img{position:absolute;inset:-6% 0 0 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+#hero .pic .chip{position:absolute;left:18px;bottom:18px;z-index:2;background:rgba(241,236,231,.9);backdrop-filter:blur(8px);border-radius:999px;padding:9px 14px;font-size:12px;font-weight:600;display:flex;gap:8px;align-items:center}
+#hero .pic .chip i{width:8px;height:8px;border-radius:50%;background:var(--wa);animation:ping 1.8s infinite}
+@media (max-width:860px){
+  #hero{grid-template-columns:1fr;grid-template-rows:auto 58svh}
+  #hero .txt{padding:104px 16px 40px}
+  #hero .pic{order:2}
+}
 
-/* marquee */
-.marquee{border-block:1px solid var(--line);padding:22px 0;overflow:hidden;white-space:nowrap;background:var(--bg2)}
-.marquee .track{display:inline-flex;gap:46px;font-family:var(--serif);font-size:clamp(26px,4vw,44px);font-style:italic;color:#cfc6b8;will-change:transform}
-.marquee .track span:nth-child(even){color:var(--gold);font-style:normal}
+/* faixa */
+.marquee{border-block:1px solid var(--line);padding:20px 0;overflow:hidden;white-space:nowrap}
+.marquee .track{display:inline-flex;gap:42px;font-family:var(--disp);font-weight:300;font-size:clamp(26px,4vw,44px);letter-spacing:.04em;will-change:transform}
+.marquee .track i{display:inline-block;width:1.5px;height:.9em;background:var(--cognac);align-self:center}
 
-section{position:relative}
-.pad{padding:clamp(90px,14vw,170px) 0}
+/* casa */
+#casa .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,90px);align-items:center}
+@media (max-width:860px){#casa .grid{grid-template-columns:1fr}}
+.big{font-family:var(--disp);font-weight:300;font-size:clamp(32px,4.6vw,58px);line-height:1.12;margin:18px 0 26px;letter-spacing:-.01em}
+.big b{font-weight:500;color:var(--cognac)}
+.big .w{display:inline-block;opacity:.15}
+.p{color:var(--mute);font-size:17px;line-height:1.75;max-width:520px}
+.amen{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.amen span{display:inline-flex;align-items:center;gap:8px;padding:10px 15px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:14px;font-weight:600}
+.amen svg{width:17px;height:17px;color:var(--cognac)}
+.frame{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:2px}
+.frame img{width:100%;height:116%;object-fit:cover;will-change:transform}
+.tag{position:absolute;right:12px;top:12px;font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.75);background:rgba(0,0,0,.25);padding:4px 7px;border-radius:99px}
+.mask{clip-path:inset(100% 0 0 0)}
 
-/* sobre */
-#sobre .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,6vw,90px);align-items:center}
-@media (max-width:860px){#sobre .grid{grid-template-columns:1fr}}
-.big{font-family:var(--serif);font-size:clamp(34px,5.2vw,64px);line-height:1.08;margin:20px 0 26px}
-.big .w{display:inline-block;opacity:.14}
-.txt{color:var(--mute);font-size:17px;line-height:1.75;max-width:520px}
-.frame{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:4px}
-.frame img{width:100%;height:118%;object-fit:cover;will-change:transform}
-.frame .tag{position:absolute;left:14px;bottom:14px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:rgba(243,237,228,.55)}
-.reveal-mask{clip-path:inset(100% 0 0 0)}
+/* visagismo (painel escuro) */
+#visagismo{background:var(--ink);color:var(--bg)}
+#visagismo .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,90px);align-items:center}
+@media (max-width:860px){#visagismo .grid{grid-template-columns:1fr}}
+#visagismo .eyebrow{color:var(--wood)}
+#visagismo .big b{color:var(--wood)}
+#visagismo .p{color:#b9b0a6}
+.steps{margin-top:34px;display:grid;gap:0}
+.steps div{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:18px 0;border-top:1px solid rgba(241,236,231,.14)}
+.steps div:last-child{border-bottom:1px solid rgba(241,236,231,.14)}
+.steps b{font-family:var(--disp);font-weight:400;color:var(--wood);font-size:20px}
+.steps span{color:#ddd5cb;line-height:1.55}
+.vprice{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 30px}
+.vprice span{border:1px solid rgba(241,236,231,.22);border-radius:999px;padding:9px 14px;font-size:13px;color:#ddd5cb}
+.vprice b{color:var(--bg)}
+#visagismo .btn-ink{background:var(--bg);color:var(--ink)}
+#visagismo .btn-ink:before{background:var(--wood)}
 
 /* serviços */
-#servicos .head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:52px}
-.list .item{display:grid;grid-template-columns:64px 1fr auto;align-items:center;gap:20px;padding:30px 0;border-top:1px solid var(--line);position:relative;cursor:pointer}
-.list .item:last-child{border-bottom:1px solid var(--line)}
-.list .item:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(201,164,92,.10),transparent);transform:scaleX(0);transform-origin:left;transition:transform .6s cubic-bezier(.7,0,.2,1)}
-.list .item:hover:before{transform:scaleX(1)}
-.list .n{font-family:var(--serif);color:var(--gold);font-size:22px}
-.list h3{font-family:var(--serif);font-weight:500;font-size:clamp(28px,4vw,46px);transition:transform .5s cubic-bezier(.7,0,.2,1)}
-.list .item:hover h3{transform:translateX(14px)}
-.list p{color:var(--mute);font-size:14px;margin-top:6px}
-.list .arrow{width:48px;height:48px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;transition:all .4s}
-.list .item:hover .arrow{background:var(--gold);border-color:var(--gold);color:#000;transform:rotate(-45deg)}
-.note{margin-top:22px;color:var(--mute);font-size:14px}
+#servicos .head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:44px}
+.list{display:grid;grid-template-columns:1fr 1fr;column-gap:56px}
+@media (max-width:760px){.list{grid-template-columns:1fr}}
+.list a{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:16px;padding:22px 0;border-top:1px solid var(--line);position:relative}
+.list a:after{content:"";position:absolute;left:0;bottom:-1px;height:1px;width:100%;background:var(--cognac);transform:scaleX(0);transform-origin:left;transition:transform .6s cubic-bezier(.7,0,.2,1)}
+.list a:hover:after{transform:scaleX(1)}
+.list h3{font-family:var(--disp);font-weight:400;font-size:clamp(22px,2.4vw,28px);transition:transform .5s cubic-bezier(.7,0,.2,1)}
+.list a:hover h3{transform:translateX(10px)}
+.list small{display:block;color:var(--mute);font-size:13px;margin-top:5px;font-family:var(--sans)}
+.list .v{font-family:var(--disp);font-size:20px;color:var(--cognac);white-space:nowrap}
+.list .v em{font-style:normal;font-size:12px;color:var(--mute);margin-right:4px}
+.note{margin-top:22px;color:var(--mute);font-size:13px}
 
-/* números */
-#numeros{background:var(--bg2);border-block:1px solid var(--line)}
-#numeros .grid{display:grid;grid-template-columns:repeat(3,1fr)}
-#numeros .cell{padding:64px 20px;text-align:center;border-left:1px solid var(--line)}
-#numeros .cell:first-child{border-left:0}
-#numeros .v{font-family:var(--serif);font-size:clamp(56px,8vw,104px);line-height:1;color:var(--gold2)}
-#numeros .l{margin-top:12px;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--mute)}
-@media (max-width:700px){#numeros .grid{grid-template-columns:1fr}#numeros .cell{border-left:0;border-top:1px solid var(--line);padding:44px 20px}#numeros .cell:first-child{border-top:0}}
+/* depoimentos */
+#depo{background:var(--bg2)}
+#depo .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+@media (max-width:860px){#depo .cards{grid-template-columns:1fr}}
+#depo .c{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:30px 26px;display:flex;flex-direction:column;gap:18px}
+#depo .c q{font-family:var(--disp);font-weight:300;font-size:23px;line-height:1.35;quotes:"“" "”"}
+#depo .c small{color:var(--mute);font-size:13px}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);margin-top:56px;border-top:1px solid var(--line)}
+.nums div{padding:34px 10px 0;text-align:center}
+.nums .v{font-family:var(--disp);font-weight:300;font-size:clamp(48px,7vw,88px);line-height:1}
+.nums .l{margin-top:10px;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--mute)}
 
 /* galeria horizontal */
 #galeria{overflow:hidden}
 #galeria .pinbox{height:100svh;display:flex;flex-direction:column;justify-content:center}
-#galeria .rail{display:flex;gap:28px;padding-left:max(16px,calc((100vw - 1180px)/2));will-change:transform}
-#galeria .card{flex:0 0 auto;width:min(420px,76vw);aspect-ratio:4/5;position:relative;overflow:hidden;border-radius:4px}
+#galeria .rail{display:flex;gap:24px;align-items:center;padding-left:max(16px,calc((100vw - 1200px)/2));will-change:transform}
+#galeria .card{flex:0 0 auto;width:min(400px,74vw);aspect-ratio:4/5;position:relative;overflow:hidden;border-radius:2px}
+#galeria .card.wide{width:min(760px,88vw);aspect-ratio:16/10}
 #galeria .card img{width:100%;height:100%;object-fit:cover;transform:scale(1.15)}
-#galeria .card .cap{position:absolute;left:18px;bottom:16px;right:18px;display:flex;justify-content:space-between;align-items:end}
-#galeria .card .cap b{font-family:var(--serif);font-weight:500;font-size:30px}
-#galeria .card .cap span{font-size:10px;letter-spacing:.2em;color:rgba(243,237,228,.6);text-transform:uppercase}
-#galeria .card:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(0,0,0,.65))}
-#galeria .card .cap{z-index:2}
-#galeria .intro{flex:0 0 auto;width:min(380px,80vw);display:flex;flex-direction:column;justify-content:center;padding-right:30px}
+#galeria .card .cap{position:absolute;left:16px;bottom:14px;z-index:2;color:#fff;font-family:var(--disp);font-size:24px}
+#galeria .card:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 60%,rgba(0,0,0,.5))}
+#galeria .intro{flex:0 0 auto;width:min(360px,80vw);padding-right:24px}
 
-/* horários + local */
-#visita .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px)}
-@media (max-width:860px){#visita .grid{grid-template-columns:1fr}}
-.hours{margin-top:30px}
+/* visite */
+#visite .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px)}
+@media (max-width:860px){#visite .grid{grid-template-columns:1fr}}
+.hours{margin-top:26px}
 .hours li{list-style:none;display:flex;justify-content:space-between;padding:15px 0;border-bottom:1px solid var(--line);color:var(--mute);font-size:16px}
-.hours li.today{color:var(--ink)}
-.hours li.today span:first-child:after{content:"hoje";margin-left:10px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#000;background:var(--gold);padding:3px 7px;border-radius:99px;vertical-align:2px}
-.status{display:inline-flex;align-items:center;gap:10px;margin-top:22px;font-weight:700;font-size:14px}
-.status i{width:9px;height:9px;border-radius:50%;background:#e5534b;box-shadow:0 0 0 0 rgba(229,83,75,.6)}
+.hours li.today{color:var(--ink);font-weight:600}
+.hours li.today span:first-child:after{content:"hoje";margin-left:10px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#fff;background:var(--cognac);padding:3px 7px;border-radius:99px;vertical-align:2px}
+.status{display:inline-flex;align-items:center;gap:10px;margin-top:18px;font-weight:700;font-size:14px}
+.status i{width:9px;height:9px;border-radius:50%;background:#d9534f}
 .status.open i{background:var(--wa);animation:ping 1.8s infinite}
 @keyframes ping{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}100%{box-shadow:0 0 0 14px rgba(37,211,102,0)}}
-.map{position:relative;border-radius:4px;overflow:hidden;min-height:380px;border:1px solid var(--line)}
-.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(1) invert(.92) contrast(.9) sepia(.25)}
+.map{position:relative;border-radius:2px;overflow:hidden;min-height:380px;border:1px solid var(--line)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(1) sepia(.18) contrast(.95)}
 .addr{margin-top:18px;color:var(--mute);line-height:1.6}
+.pay{margin-top:14px;font-size:13px;color:var(--mute)}
 
-/* CTA final */
+/* final */
 #final{text-align:center;overflow:hidden}
-#final h2{font-family:var(--serif);font-weight:500;font-size:clamp(50px,11vw,150px);line-height:.92}
-#final h2 em{color:var(--gold2)}
-#final p{color:var(--mute);margin:24px auto 36px;max-width:440px;font-size:17px;line-height:1.6}
-.ring{position:absolute;left:50%;top:50%;width:min(900px,140vw);aspect-ratio:1;border:1px solid rgba(201,164,92,.16);border-radius:50%;transform:translate(-50%,-50%);pointer-events:none}
-.ring.r2{width:min(640px,100vw)} .ring.r3{width:min(1160px,180vw)}
+#final .logo{font-size:clamp(56px,12vw,160px)}
+#final p{color:var(--mute);margin:26px auto 34px;max-width:440px;font-size:17px;line-height:1.6}
+#final .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.lines{position:absolute;inset:0;pointer-events:none;display:flex;justify-content:space-between;padding:0 6vw;opacity:.5}
+.lines i{width:1px;background:linear-gradient(transparent,var(--wood),transparent);transform:scaleY(0)}
 
-footer{border-top:1px solid var(--line);padding:34px 0 110px;color:var(--mute);font-size:13px}
-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer{border-top:1px solid var(--line);padding:30px 0 110px;color:var(--mute);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+footer .logo{font-size:18px;color:var(--ink)}
 
-/* whatsapp flutuante */
 .wa{position:fixed;right:18px;bottom:18px;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 10px 30px rgba(37,211,102,.35);transform:scale(0)}
 .wa svg{width:30px;height:30px;fill:#fff}
-.wa:before{content:"";position:absolute;inset:0;border-radius:50%;animation:ping 2.2s infinite}
-
-/* faixa de prévia */
-.demo{position:fixed;left:16px;bottom:18px;z-index:60;font-size:11px;padding:8px 12px;border-radius:99px;background:rgba(19,17,15,.9);border:1px solid var(--line);color:var(--mute);max-width:calc(100% - 110px)}
-.demo b{color:var(--gold)}
-
-/* cursor */
-.cursor{position:fixed;left:0;top:0;width:38px;height:38px;border:1px solid var(--gold);border-radius:50%;pointer-events:none;z-index:95;transform:translate(-50%,-50%);transition:width .3s,height .3s,background .3s;mix-blend-mode:difference}
-.cursor.big{width:84px;height:84px;background:rgba(201,164,92,.15)}
+.demo{position:fixed;left:16px;bottom:18px;z-index:60;font-size:11px;padding:8px 12px;border-radius:99px;background:rgba(18,17,16,.88);color:#cfc6bc;max-width:calc(100% - 110px)}
+.demo b{color:#fff}
+.cursor{position:fixed;left:0;top:0;width:36px;height:36px;border:1px solid var(--ink);border-radius:50%;pointer-events:none;z-index:95;transform:translate(-50%,-50%);transition:width .3s,height .3s,background .3s,border-color .3s}
+.cursor.big{width:80px;height:80px;background:rgba(154,90,50,.12);border-color:var(--cognac)}
 @media (hover:none){.cursor{display:none}}
 
 @media (prefers-reduced-motion:reduce){
-  #loader{display:none}
-  #hero h1 .ln span,#loader .logo span{transform:none}
-  .big .w{opacity:1}
-  .reveal-mask{clip-path:none}
-  .wa{transform:none}
+  #loader .logo i{transform:none} #loader .clip span,#hero .brand .clip span{transform:none}
+  .big .w{opacity:1} .mask{clip-path:none} .wa{transform:none} .lines i{transform:none}
 }
 </style>
 </head>
 <body>
 
-<div id="loader" aria-hidden="true">
-  <div class="logo"><span>S</span><span>P</span><span>A</span><span>Z</span><span>I</span><span>O</span></div>
-  <div class="bar"><i></i></div>
-</div>
+<div id="loader" aria-hidden="true"><span class="logo"><i></i><span class="clip"><span>SPAZIO</span></span></span></div>
 <div class="cursor" aria-hidden="true"></div>
 
-<nav id="nav">
-  <div class="wrap">
-    <a href="#hero" class="brand">SPAZIO<small>BARBEARIA</small></a>
-    <div class="links"><a href="#sobre">A casa</a><a href="#servicos">Serviços</a><a href="#galeria">Galeria</a><a href="#visita">Visite</a></div>
-    <a class="btn btn-gold wa-link" href="#" data-magnetic>Agendar</a>
-  </div>
-</nav>
+<nav id="nav"><div class="wrap">
+  <a href="#hero" class="logo" aria-label="Spazio"><i></i>SPAZIO</a>
+  <div class="links"><a href="#casa">A casa</a><a href="#visagismo">Visagismo</a><a href="#servicos">Serviços</a><a href="#visite">Visite</a></div>
+  <a class="btn btn-ink ab-link" href="#" data-magnetic>Agendar</a>
+</div></nav>
 
 <header id="hero">
-  <div class="bg"></div>
-  <div class="wrap content">
-    <a class="rating" href="https://www.google.com/maps/place/Barbearia+Spazio/data=!4m7!3m6!1s0x952735f1211b5bfd:0x92dffb5f07efb579!8m2!3d-27.6260696!4d-48.6759245!16s%2Fg%2F11pkdtg634!19sChIJ_VsbIfE1J5URebXvB1_735I" target="_blank" rel="noopener">
-      <span class="g"><svg width="15" height="15" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9 3.6l6.7-6.7C35.6 2.4 30.2 0 24 0 14.6 0 6.6 5.4 2.6 13.3l7.8 6C12.3 13.6 17.6 9.5 24 9.5z"/><path fill="#4285F4" d="M46.1 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.4c-.5 2.9-2.2 5.3-4.6 6.9l7.5 5.8c4.4-4 6.8-10 6.8-17.2z"/><path fill="#FBBC05" d="M10.4 28.7c-.5-1.4-.8-3-.8-4.7s.3-3.2.8-4.7l-7.8-6C1 16.6 0 20.2 0 24s1 7.4 2.6 10.7l7.8-6z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.8-5.8l-7.5-5.8c-2.1 1.4-4.9 2.3-8.3 2.3-6.4 0-11.8-4.3-13.6-10l-7.8 6C6.6 42.6 14.6 48 24 48z"/></svg></span>
+  <div class="txt">
+    <a class="rating" target="_blank" rel="noopener" href="https://www.google.com/maps/place/Barbearia+Spazio/data=!4m7!3m6!1s0x952735f1211b5bfd:0x92dffb5f07efb579!8m2!3d-27.6260696!4d-48.6759245!16s%2Fg%2F11pkdtg634!19sChIJ_VsbIfE1J5URebXvB1_735I">
+      <span class="g"><svg width="14" height="14" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9 3.6l6.7-6.7C35.6 2.4 30.2 0 24 0 14.6 0 6.6 5.4 2.6 13.3l7.8 6C12.3 13.6 17.6 9.5 24 9.5z"/><path fill="#4285F4" d="M46.1 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.4c-.5 2.9-2.2 5.3-4.6 6.9l7.5 5.8c4.4-4 6.8-10 6.8-17.2z"/><path fill="#FBBC05" d="M10.4 28.7c-.5-1.4-.8-3-.8-4.7s.3-3.2.8-4.7l-7.8-6C1 16.6 0 20.2 0 24s1 7.4 2.6 10.7l7.8-6z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.8-5.8l-7.5-5.8c-2.1 1.4-4.9 2.3-8.3 2.3-6.4 0-11.8-4.3-13.6-10l-7.8 6C6.6 42.6 14.6 48 24 48z"/></svg></span>
       <b><span data-count="4.9" data-dec="1">0,0</span></b><span class="stars">★★★★★</span><span><span data-count="336">0</span> avaliações</span>
     </a>
-    <h1><span class="ln"><span>Barbearia</span></span><span class="ln"><span><em>Spazio</em></span></span></h1>
-    <p class="lead">Corte e barba com hora marcada, no coração da Pedra Branca. Você chega, senta e sai do jeito que queria.</p>
+    <div class="logo brand" aria-label="Spazio"><i></i><span class="clip"><span>SPAZIO</span></span></div>
+    <h1>Barbearia e <b>visagismo</b> na Pedra Branca. O corte pensado para o seu rosto.</h1>
     <div class="ctas">
-      <a class="btn btn-gold wa-link" href="#" data-magnetic><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.1.3.7 1.1 1.5 1.8 1 .9 1.8 1.2 2.1 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.5z"/></svg>Agendar pelo WhatsApp</a>
-      <a class="btn btn-line" href="#servicos">Ver serviços</a>
+      <a class="btn btn-ink ab-link" href="#" data-magnetic><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>Agendar horário</a>
+      <a class="btn btn-line wa-link" href="#">Falar no WhatsApp</a>
     </div>
   </div>
-  <div class="scroll-hint">ROLE<i></i></div>
+  <div class="pic"><img src="img/hero.jpg" alt="Salão claro com cadeiras de couro caramelo e madeira"><span class="tag">ilustrativa</span><span class="chip" id="chip"><i></i><span>Aberto agora</span></span></div>
 </header>
 
 <div class="marquee" aria-hidden="true"><div class="track">
-  <span>Corte</span><span>✦</span><span>Barba</span><span>✦</span><span>Degradê</span><span>✦</span><span>Navalha</span><span>✦</span><span>Acabamento</span><span>✦</span><span>Hora marcada</span><span>✦</span>
-  <span>Corte</span><span>✦</span><span>Barba</span><span>✦</span><span>Degradê</span><span>✦</span><span>Navalha</span><span>✦</span><span>Acabamento</span><span>✦</span><span>Hora marcada</span><span>✦</span>
+  <span>Cabelo</span><i></i><span>Barba</span><i></i><span>Visagismo</span><i></i><span>Sobrancelha</span><i></i><span>Hidratação</span><i></i><span>Limpeza de pele</span><i></i>
+  <span>Cabelo</span><i></i><span>Barba</span><i></i><span>Visagismo</span><i></i><span>Sobrancelha</span><i></i><span>Hidratação</span><i></i><span>Limpeza de pele</span><i></i>
 </div></div>
 
-<section id="sobre" class="pad">
+<section id="casa" class="pad">
   <div class="wrap grid">
     <div>
       <div class="eyebrow">A casa</div>
-      <p class="big" id="manifesto">Aqui o corte não é pressa. É o seu tempo, a sua conversa e o acabamento que só quem faz com cuidado entrega.</p>
-      <p class="txt">336 clientes já deixaram a sua nota no Google, e a média é 4,9 de 5. É esse padrão que espera por você na Av. Pedra Branca: ambiente confortável, profissionais atentos e horário respeitado.</p>
+      <p class="big" id="manifesto">Luz do dia, madeira clara e cadeira de couro. Aqui o corte começa pela conversa e termina num acabamento que dura até a próxima visita.</p>
+      <p class="p">Tem cliente que sai do centro de Floripa todo sábado só para cortar aqui. É por isso que a Spazio tem 4,9 de nota com 336 avaliações no Google.</p>
+      <div class="amen">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h9v15a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3z"/><path d="M15 7h2a3 3 0 0 1 0 6h-2"/></svg>Cerveja gelada</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v20M4.9 6l14.2 12M4.9 18 19.1 6"/></svg>Climatizado</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="7" width="20" height="12" rx="4"/><path d="M7 11v4M5 13h4M16 12h.01M18 14h.01"/></svg>Videogame na espera</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>Cartão e dinheiro</span>
+      </div>
     </div>
-    <div class="frame reveal-mask" id="sobreFrame"><img src="img/corte.jpg" alt="Barbeiro fazendo um degradê"><span class="tag">imagem ilustrativa</span></div>
+    <div class="frame mask" id="casaFrame"><img src="img/salao.jpg" alt="Salão com cadeiras de couro e janelas"><span class="tag">ilustrativa</span></div>
   </div>
 </section>
 
-<section id="servicos" class="pad" style="padding-top:0">
+<section id="visagismo" class="pad">
+  <div class="wrap grid">
+    <div class="frame mask" id="visFrame"><img src="img/corte.jpg" alt="Barbeiro fazendo degradê"><span class="tag">ilustrativa</span></div>
+    <div>
+      <div class="eyebrow">Especialidade da casa</div>
+      <p class="big">Visagismo: o corte que <b>conversa</b> com o formato do seu rosto.</p>
+      <p class="p">Antes da máquina, o visagista olha formato do rosto, linha do cabelo, barba e o seu dia a dia. O resultado é um estilo que valoriza você e é fácil de manter.</p>
+      <div class="steps">
+        <div><b>01</b><span>Leitura do rosto, do cabelo e da barba</span></div>
+        <div><b>02</b><span>Proposta de corte e de desenho de barba</span></div>
+        <div><b>03</b><span>Execução e dicas para manter em casa</span></div>
+      </div>
+      <div class="vprice"><span>Cabelo com visagista <b>a partir de R$ 120</b></span><span>Visagismo óptico <b>R$ 200</b></span><span>Visagismo com Jonathan <b>R$ 800</b></span></div>
+      <a class="btn btn-ink ab-link" href="#">Agendar visagismo</a>
+    </div>
+  </div>
+</section>
+
+<section id="servicos" class="pad">
   <div class="wrap">
     <div class="head">
-      <div><div class="eyebrow">Serviços</div><p class="big" style="margin-bottom:0">O que fazemos <em class="gold">bem</em>.</p></div>
-      <a class="btn btn-line wa-link" href="#">Consultar valores</a>
+      <div><div class="eyebrow">Serviços</div><p class="big" style="margin-bottom:0">Do corte rápido ao <b>cuidado completo</b>.</p></div>
+      <a class="btn btn-line ab-link" href="#">Ver agenda completa</a>
     </div>
     <div class="list">
-      <a class="item wa-link" href="#" data-servico="corte"><span class="n">01</span><div><h3>Corte</h3><p>Clássico, social ou degradê, do jeito que combina com você.</p></div><span class="arrow">→</span></a>
-      <a class="item wa-link" href="#" data-servico="barba"><span class="n">02</span><div><h3>Barba</h3><p>Desenho, alinhamento e acabamento na navalha.</p></div><span class="arrow">→</span></a>
-      <a class="item wa-link" href="#" data-servico="corte e barba"><span class="n">03</span><div><h3>Corte + Barba</h3><p>O combo completo para sair pronto.</p></div><span class="arrow">→</span></a>
-      <a class="item wa-link" href="#" data-servico="acabamento"><span class="n">04</span><div><h3>Acabamento</h3><p>Pezinho e contorno entre um corte e outro.</p></div><span class="arrow">→</span></a>
+      <a class="ab-link" href="#"><div><h3>Cabelo</h3><small>Corte com acabamento</small></div><span class="v"><em>a partir de</em>R$ 90</span></a>
+      <a class="ab-link" href="#"><div><h3>Barba visagista</h3><small>Desenho pensado para o rosto</small></div><span class="v">R$ 120</span></a>
+      <a class="ab-link" href="#"><div><h3>Corte máquina</h3><small>Um pente ou raspado</small></div><span class="v">R$ 40</span></a>
+      <a class="ab-link" href="#"><div><h3>Corte máquina + barba</h3><small>O combo rápido</small></div><span class="v">R$ 130</span></a>
+      <a class="ab-link" href="#"><div><h3>Acabamento / pezinho</h3><small>Entre um corte e outro</small></div><span class="v">R$ 35</span></a>
+      <a class="ab-link" href="#"><div><h3>Cabelo infantil</h3><small>Para os pequenos</small></div><span class="v">R$ 90</span></a>
+      <a class="ab-link" href="#"><div><h3>Hidratação Gold</h3><small>Com redutor de volume e ondulação</small></div><span class="v">R$ 60</span></a>
+      <a class="ab-link" href="#"><div><h3>Limpeza de pele Eco Spa</h3><small>Pele limpa sem agredir</small></div><span class="v">R$ 130</span></a>
+      <a class="ab-link" href="#"><div><h3>Sobrancelha</h3><small>Na navalha ou na cera</small></div><span class="v"><em>a partir de</em>R$ 25</span></a>
+      <a class="ab-link" href="#"><div><h3>Cabelo 2x</h3><small>Plano de segunda a quarta</small></div><span class="v">R$ 139,90</span></a>
     </div>
-    <p class="note">Toque em um serviço e fale direto com a barbearia no WhatsApp.</p>
+    <p class="note">Valores da agenda online da Spazio (AppBarber) em dezembro de 2026. Toque em um serviço para agendar.</p>
   </div>
 </section>
 
-<section id="numeros">
-  <div class="wrap grid">
-    <div class="cell"><div class="v"><span data-count="4.9" data-dec="1">0,0</span></div><div class="l">Nota no Google</div></div>
-    <div class="cell"><div class="v"><span data-count="336">0</span></div><div class="l">Avaliações</div></div>
-    <div class="cell"><div class="v"><span data-count="6">0</span></div><div class="l">Dias por semana</div></div>
+<section id="depo" class="pad">
+  <div class="wrap">
+    <div class="eyebrow">Quem senta na cadeira</div>
+    <p class="big" style="margin-bottom:0">O que os clientes dizem no Google.</p>
+    <div class="cards">
+      <div class="c"><span class="stars">★★★★★</span><q>Faço questão de sair do centro de Floripa até a Pedra Branca todos os sábados.</q><small>Cliente no Google</small></div>
+      <div class="c"><span class="stars">★★★★★</span><q>Ótimo espaço, cerveja gelada, preço justo e serviço de qualidade.</q><small>Cliente no Google</small></div>
+      <div class="c"><span class="stars">★★★★★</span><q>Ótimos profissionais, ambiente, tratamento VIP e corte excelente.</q><small>Cliente no Google</small></div>
+    </div>
+    <div class="nums">
+      <div><div class="v"><span data-count="4.9" data-dec="1">0,0</span></div><div class="l">Nota no Google</div></div>
+      <div><div class="v"><span data-count="336">0</span></div><div class="l">Avaliações</div></div>
+      <div><div class="v"><span data-count="5" data-dec="1">0,0</span></div><div class="l">Nota no AppBarber</div></div>
+    </div>
   </div>
 </section>
 
 <section id="galeria">
-  <div class="pinbox">
-    <div class="rail">
-      <div class="intro"><div class="eyebrow">Galeria</div><p class="big">Detalhe é o que separa um corte de um <em class="gold">bom</em> corte.</p><p class="txt" style="font-size:13px">Imagens ilustrativas. No site final entram as fotos da própria Spazio.</p></div>
-      <div class="card"><img src="img/hero.jpg" alt="Ambiente da barbearia"><div class="cap"><b>Ambiente</b><span>ilustrativa</span></div></div>
-      <div class="card"><img src="img/corte.jpg" alt="Corte degradê"><div class="cap"><b>Degradê</b><span>ilustrativa</span></div></div>
-      <div class="card"><img src="img/barba.jpg" alt="Barba na navalha"><div class="cap"><b>Barba</b><span>ilustrativa</span></div></div>
-      <div class="card"><img src="img/ferramentas.jpg" alt="Ferramentas de barbeiro"><div class="cap"><b>Ofício</b><span>ilustrativa</span></div></div>
-    </div>
-  </div>
+  <div class="pinbox"><div class="rail">
+    <div class="intro"><div class="eyebrow">O espaço</div><p class="big">Um lugar que dá vontade de <b>ficar</b>.</p><p class="p" style="font-size:13px">Imagens ilustrativas. No site final entram as fotos da própria Spazio.</p></div>
+    <div class="card wide"><img src="img/salao.jpg" alt="Salão"><span class="cap">O salão</span></div>
+    <div class="card"><img src="img/hero.jpg" alt="Cadeiras de couro"><span class="cap">Couro e madeira</span></div>
+    <div class="card"><img src="img/barba.jpg" alt="Barba na navalha"><span class="cap">Barba</span></div>
+    <div class="card"><img src="img/ferramentas.jpg" alt="Ferramentas"><span class="cap">Ofício</span></div>
+  </div></div>
 </section>
 
-<section id="visita" class="pad">
+<section id="visite" class="pad">
   <div class="wrap grid">
     <div>
       <div class="eyebrow">Visite</div>
@@ -279,81 +326,85 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <ul class="hours" id="hours"></ul>
     </div>
     <div>
-      <div class="map"><iframe loading="lazy" title="Mapa da Barbearia Spazio" src="https://www.google.com/maps?q=Barbearia%20Spazio%2C%20Av.%20Pedra%20Branca%2C%20303%2C%20Palho%C3%A7a%20-%20SC&output=embed"></iframe></div>
-      <p class="addr">Av. Pedra Branca, 303, sala 03<br>Pedra Branca, Palhoça - SC, 88137-270</p>
+      <div class="map"><iframe loading="lazy" title="Mapa da Spazio" src="https://www.google.com/maps?q=Barbearia%20Spazio%2C%20Av.%20Pedra%20Branca%2C%20303%2C%20Palho%C3%A7a%20-%20SC&output=embed"></iframe></div>
+      <p class="addr">Av. Pedra Branca, 303, sala 03 (Castel St Elmo)<br>Pedra Branca, Palhoça - SC, 88137-270</p>
+      <p class="pay">Crédito, débito e dinheiro.</p>
       <a class="btn btn-line" style="margin-top:18px" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Barbearia%20Spazio%2C%20Av.%20Pedra%20Branca%2C%20303%2C%20Palho%C3%A7a">Como chegar</a>
     </div>
   </div>
 </section>
 
 <section id="final" class="pad">
-  <div class="ring"></div><div class="ring r2"></div><div class="ring r3"></div>
+  <div class="lines"><i></i><i></i><i></i><i></i><i></i></div>
   <div class="wrap" style="position:relative">
     <div class="eyebrow">Hora marcada</div>
-    <h2 style="margin-top:18px">Seu próximo<br>corte é <em>aqui</em>.</h2>
-    <p>Escolha o horário pelo WhatsApp e chegue na hora certa, sem fila.</p>
-    <a class="btn btn-gold wa-link" href="#" data-magnetic>Agendar agora</a>
+    <div style="margin-top:26px"><span class="logo"><i></i>SPAZIO</span></div>
+    <p>Escolha o profissional e o horário na agenda online. Chegou, sentou.</p>
+    <div class="ctas"><a class="btn btn-ink ab-link" href="#" data-magnetic>Agendar agora</a><a class="btn btn-line wa-link" href="#">WhatsApp</a></div>
   </div>
 </section>
 
-<footer><div class="wrap"><span>© Barbearia Spazio · Palhoça, SC</span><span>Pedra Branca · (48) 99146-9518</span></div></footer>
+<footer><div class="wrap"><span class="logo"><i></i>SPAZIO</span><span>Barbearia e visagismo · Pedra Branca, Palhoça · (48) 99146-9518</span></div></footer>
 
-<a class="wa wa-link" href="#" aria-label="Agendar pelo WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.1.3.7 1.1 1.5 1.8 1 .9 1.8 1.2 2.1 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.5z"/></svg></a>
+<a class="wa wa-link" href="#" aria-label="WhatsApp da Spazio"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.1.3.7 1.1 1.5 1.8 1 .9 1.8 1.2 2.1 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.5z"/></svg></a>
 <div class="demo">Prévia feita por <b>Arthur</b> · demonstração</div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
 <script>
-const FONE='5548991469518';
-document.querySelectorAll('.wa-link').forEach(a=>{
-  const s=a.dataset.servico;
-  const msg=s?`Olá! Vi o site da Spazio e quero agendar ${s}.`:'Olá! Vi o site da Spazio e quero agendar um horário.';
-  a.href=`https://wa.me/${FONE}?text=${encodeURIComponent(msg)}`; a.target='_blank'; a.rel='noopener';
-});
+const FONE='5548991469518', AGENDA='https://sites.appbarber.com.br/barbeariaspazio-vj1n';
+document.querySelectorAll('.wa-link').forEach(a=>{a.href=`https://wa.me/${FONE}?text=${encodeURIComponent('Olá! Vi o site da Spazio e quero agendar um horário.')}`;a.target='_blank';a.rel='noopener'});
+document.querySelectorAll('.ab-link').forEach(a=>{a.href=AGENDA;a.target='_blank';a.rel='noopener'});
 
-// horários reais (Google Maps)
-const H=[['Domingo',null],['Segunda','09:00','20:00'],['Terça','09:00','20:00'],['Quarta','09:00','20:00'],['Quinta','09:00','20:00'],['Sexta','09:00','21:00'],['Sábado','09:00','17:00']];
-const now=new Date(), d=now.getDay(), ul=document.getElementById('hours');
-[1,2,3,4,5,6,0].forEach(i=>{const [n,a,b]=H[i];const li=document.createElement('li');if(i===d)li.className='today';li.innerHTML=`<span>${n}</span><span>${a?a+' – '+b:'Fechado'}</span>`;ul.appendChild(li);});
-(function(){const [,a,b]=H[d];const st=document.getElementById('status');const m=now.getHours()*60+now.getMinutes();const toM=t=>+t.slice(0,2)*60+ +t.slice(3);
-  if(a&&m>=toM(a)&&m<toM(b)){st.classList.add('open');st.lastElementChild.textContent=`Aberto agora · fecha às ${b}`}
-  else{let k=d,txt='';for(let j=1;j<=7;j++){k=(d+j)%7;if(H[k][1]){txt=(j===1?'amanhã':H[k][0].toLowerCase())+' às '+H[k][1];break}} if(a&&m<toM(a))txt='hoje às '+a; st.lastElementChild.textContent='Fechado agora · abre '+txt}
+// horários da agenda online (AppBarber)
+const H=[['Domingo',null],['Segunda','10:00','21:00'],['Terça','10:00','21:00'],['Quarta','10:00','21:00'],['Quinta','10:00','21:00'],['Sexta','10:00','21:00'],['Sábado','09:00','18:00']];
+const now=new Date(),d=now.getDay(),ul=document.getElementById('hours');
+[1,2,3,4,5,6,0].forEach(i=>{const [n,a,b]=H[i];const li=document.createElement('li');if(i===d)li.className='today';li.innerHTML=`<span>${n}</span><span>${a?a+' – '+b:'Fechado'}</span>`;ul.appendChild(li)});
+(function(){const [,a,b]=H[d],st=document.getElementById('status'),chip=document.getElementById('chip');const m=now.getHours()*60+now.getMinutes(),toM=t=>+t.slice(0,2)*60+ +t.slice(3);
+  if(a&&m>=toM(a)&&m<toM(b)){st.classList.add('open');st.lastElementChild.textContent=`Aberto agora · fecha às ${b}`;chip.lastElementChild.textContent=`Aberto agora · até ${b}`}
+  else{let txt='';if(a&&m<toM(a))txt='hoje às '+a;else for(let j=1;j<=7;j++){const k=(d+j)%7;if(H[k][1]){txt=(j===1?'amanhã':H[k][0].toLowerCase())+' às '+H[k][1];break}}
+    st.lastElementChild.textContent='Fechado agora · abre '+txt;chip.lastElementChild.textContent='Abre '+txt;chip.firstElementChild.style.cssText='background:#d9534f;animation:none'}
 })();
 
 const navEl=document.getElementById('nav');const navUpd=()=>navEl.classList.toggle('solid',scrollY>60);addEventListener('scroll',navUpd,{passive:true});navUpd();
-const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches && !location.search.includes('motion');
-if(reduce){document.getElementById('loader').style.display='none';document.querySelector('.wa').style.transform='none';}
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.search.includes('motion');
 const fmt=(v,dec)=>dec?v.toFixed(dec).replace('.',','):Math.round(v).toString();
 function count(el){const to=+el.dataset.count,dec=+(el.dataset.dec||0),o={v:0};gsap.to(o,{v:to,duration:2,ease:'power3.out',onUpdate:()=>el.textContent=fmt(o.v,dec)})}
 
-if(reduce||!window.gsap){document.querySelectorAll('[data-count]').forEach(e=>e.textContent=fmt(+e.dataset.count,+(e.dataset.dec||0)));}
-else{
+if(reduce||!window.gsap){
+  document.getElementById('loader').style.display='none';document.querySelector('.wa').style.transform='none';
+  document.querySelectorAll('[data-count]').forEach(e=>e.textContent=fmt(+e.dataset.count,+(e.dataset.dec||0)));
+}else{
 gsap.registerPlugin(ScrollTrigger);
 const lenis=new Lenis({lerp:.09});
 lenis.on('scroll',ScrollTrigger.update);
-gsap.ticker.add(t=>lenis.raf(t*1000)); gsap.ticker.lagSmoothing(0);
+gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);
 document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const id=a.getAttribute('href');if(id.length>1){e.preventDefault();lenis.scrollTo(id,{offset:-60})}}));
 
-// preloader -> hero
+// abertura: o traço da logo cresce e o SPAZIO sai de trás dele
+gsap.set('#hero .pic',{clipPath:'inset(0 0 0 100%)'});
 const tl=gsap.timeline();
-tl.to('#loader .logo span',{y:0,duration:.8,ease:'expo.out',stagger:.06})
-  .to('#loader .bar i',{scaleX:1,duration:.9,ease:'power2.inOut'},'<.1')
-  .to('#loader .logo span',{y:'-110%',duration:.55,ease:'power3.in',stagger:.04},'+=.15')
-  .to('#loader',{clipPath:'inset(0 0 100% 0)',duration:.9,ease:'expo.inOut'},'-=.25')
+tl.to('#loader .logo i',{scaleY:1,duration:.7,ease:'expo.out'})
+  .to('#loader .clip span',{x:0,duration:.9,ease:'expo.out'},'-=.25')
+  .to('#loader .clip span',{x:'-105%',duration:.5,ease:'power3.in'},'+=.35')
+  .to('#loader .logo i',{scaleY:0,duration:.4,ease:'power3.in'},'-=.15')
+  .to('#loader',{clipPath:'inset(0 0 100% 0)',duration:.85,ease:'expo.inOut'},'-=.1')
   .set('#loader',{display:'none'})
-  .to('#hero .bg',{scale:1.04,duration:2.4,ease:'expo.out'},'-=.75')
-  .to('#hero h1 .ln span',{y:0,duration:1.1,ease:'expo.out',stagger:.12},'<.15')
-  .from('#hero .rating',{y:20,opacity:0,duration:.8,ease:'expo.out',onStart:()=>document.querySelectorAll('#hero [data-count]').forEach(count)},'<.2')
-  .from('#hero .lead, #hero .ctas',{y:26,opacity:0,duration:.9,ease:'expo.out',stagger:.1},'<.15')
-  .from('#nav',{y:-80,opacity:0,duration:.8,ease:'expo.out'},'<')
-  .to('.wa',{scale:1,duration:.7,ease:'back.out(2)'},'<.3');
+  .to('#hero .pic',{clipPath:'inset(0 0 0 0%)',duration:1.3,ease:'expo.inOut'},'-=.6')
+  .from('#hero .pic img',{scale:1.25,duration:2,ease:'expo.out'},'<')
+  .to('#hero .brand .clip span',{y:0,duration:1.1,ease:'expo.out'},'-=1.3')
+  .from('#hero .brand i',{scaleY:0,duration:.9,ease:'expo.out'},'<')
+  .from('#hero .rating',{y:16,opacity:0,duration:.8,ease:'expo.out',onStart:()=>document.querySelectorAll('#hero [data-count]').forEach(count)},'<.15')
+  .from('#hero h1, #hero .ctas',{y:24,opacity:0,duration:.9,ease:'expo.out',stagger:.1},'<.1')
+  .from('#nav',{y:-70,opacity:0,duration:.8,ease:'expo.out'},'<')
+  .from('#chip',{y:20,opacity:0,duration:.7,ease:'expo.out'},'<.3')
+  .to('.wa',{scale:1,duration:.7,ease:'back.out(2)'},'<');
 
-// parallax do hero
-gsap.to('#hero .bg',{yPercent:18,ease:'none',scrollTrigger:{trigger:'#hero',start:'top top',end:'bottom top',scrub:true}});
-gsap.to('#hero .content',{yPercent:-25,opacity:.15,ease:'none',scrollTrigger:{trigger:'#hero',start:'top top',end:'bottom top',scrub:true}});
+gsap.to('#hero .pic img',{yPercent:10,ease:'none',scrollTrigger:{trigger:'#hero',start:'top top',end:'bottom top',scrub:true}});
+gsap.to('#hero .txt',{yPercent:-12,opacity:.3,ease:'none',scrollTrigger:{trigger:'#hero',start:'top top',end:'bottom top',scrub:true}});
 
-// marquee com velocidade do scroll
+// faixa: acelera com a rolagem
 const tr=document.querySelector('.marquee .track');let x=0,v=1;
 lenis.on('scroll',e=>{v=1+Math.min(Math.abs(e.velocity)*.25,8)});
 gsap.ticker.add(()=>{x-=v*.6;const w=tr.scrollWidth/2;if(-x>=w)x+=w;tr.style.transform=`translateX(${x}px)`;v+=(1-v)*.05});
@@ -361,37 +412,36 @@ gsap.ticker.add(()=>{x-=v*.6;const w=tr.scrollWidth/2;if(-x>=w)x+=w;tr.style.tra
 // manifesto palavra a palavra
 const man=document.getElementById('manifesto');man.innerHTML=man.textContent.split(' ').map(w=>`<span class="w">${w}</span>`).join(' ');
 gsap.to('#manifesto .w',{opacity:1,stagger:.08,ease:'none',scrollTrigger:{trigger:'#manifesto',start:'top 80%',end:'bottom 45%',scrub:true}});
-document.querySelectorAll('.big:not(#manifesto)').forEach(el=>gsap.from(el,{y:50,opacity:0,duration:1.1,ease:'expo.out',scrollTrigger:{trigger:el,start:'top 85%'}}));
+document.querySelectorAll('.big:not(#manifesto)').forEach(el=>gsap.from(el,{y:46,opacity:0,duration:1.1,ease:'expo.out',scrollTrigger:{trigger:el,start:'top 86%'}}));
+gsap.from('.amen span',{y:20,opacity:0,duration:.7,ease:'expo.out',stagger:.07,scrollTrigger:{trigger:'.amen',start:'top 88%'}});
 
-// imagem com máscara + parallax interno
-gsap.to('#sobreFrame',{clipPath:'inset(0% 0 0 0)',duration:1.4,ease:'expo.inOut',scrollTrigger:{trigger:'#sobreFrame',start:'top 80%'}});
-gsap.fromTo('#sobreFrame img',{yPercent:-8},{yPercent:0,ease:'none',scrollTrigger:{trigger:'#sobreFrame',start:'top bottom',end:'bottom top',scrub:true}});
+// fotos com máscara + parallax interno
+['#casaFrame','#visFrame'].forEach(f=>{
+  gsap.to(f,{clipPath:'inset(0% 0 0 0)',duration:1.4,ease:'expo.inOut',scrollTrigger:{trigger:f,start:'top 80%'}});
+  gsap.fromTo(f+' img',{yPercent:-8},{yPercent:0,ease:'none',scrollTrigger:{trigger:f,start:'top bottom',end:'bottom top',scrub:true}});
+});
+gsap.from('.steps div',{x:-30,opacity:0,duration:.8,ease:'expo.out',stagger:.1,scrollTrigger:{trigger:'.steps',start:'top 85%'}});
+gsap.from('.vprice span',{y:16,opacity:0,duration:.7,ease:'expo.out',stagger:.08,scrollTrigger:{trigger:'.vprice',start:'top 90%'}});
 
-// lista de serviços
-gsap.from('.list .item',{y:60,opacity:0,duration:1,ease:'expo.out',stagger:.1,scrollTrigger:{trigger:'.list',start:'top 80%'}});
-
-// números
-document.querySelectorAll('#numeros [data-count]').forEach(el=>ScrollTrigger.create({trigger:el,start:'top 85%',once:true,onEnter:()=>count(el)}));
-gsap.from('#numeros .cell',{y:40,opacity:0,duration:1,ease:'expo.out',stagger:.12,scrollTrigger:{trigger:'#numeros',start:'top 80%'}});
+gsap.from('.list a',{y:40,opacity:0,duration:.9,ease:'expo.out',stagger:.05,scrollTrigger:{trigger:'.list',start:'top 82%'}});
+gsap.from('#depo .c',{y:60,opacity:0,rotate:1.5,duration:1,ease:'expo.out',stagger:.12,scrollTrigger:{trigger:'#depo .cards',start:'top 82%'}});
+document.querySelectorAll('.nums [data-count]').forEach(el=>ScrollTrigger.create({trigger:el,start:'top 88%',once:true,onEnter:()=>count(el)}));
 
 // galeria horizontal fixa
-const rail=document.querySelector('#galeria .rail');
-const dist=()=>rail.scrollWidth-innerWidth+32;
+const rail=document.querySelector('#galeria .rail');const dist=()=>rail.scrollWidth-innerWidth+32;
 gsap.to(rail,{x:()=>-dist(),ease:'none',scrollTrigger:{trigger:'#galeria',pin:'.pinbox',start:'top top',end:()=>'+='+dist(),scrub:1,invalidateOnRefresh:true}});
 gsap.utils.toArray('#galeria .card img').forEach(img=>gsap.to(img,{scale:1,ease:'none',scrollTrigger:{trigger:'#galeria',start:'top top',end:()=>'+='+dist(),scrub:true}}));
 
-// horários
-gsap.from('.hours li',{x:-30,opacity:0,duration:.8,ease:'expo.out',stagger:.06,scrollTrigger:{trigger:'.hours',start:'top 85%'}});
+gsap.from('.hours li',{x:-30,opacity:0,duration:.8,ease:'expo.out',stagger:.06,scrollTrigger:{trigger:'.hours',start:'top 86%'}});
 gsap.from('.map',{clipPath:'inset(0 0 0 100%)',duration:1.4,ease:'expo.inOut',scrollTrigger:{trigger:'.map',start:'top 80%'}});
 
-// CTA final
-gsap.from('#final h2',{scale:.85,opacity:0,duration:1.3,ease:'expo.out',scrollTrigger:{trigger:'#final',start:'top 75%'}});
-gsap.utils.toArray('.ring').forEach((r,i)=>gsap.fromTo(r,{scale:.6,opacity:0},{scale:1,opacity:1,ease:'none',scrollTrigger:{trigger:'#final',start:'top bottom',end:'center center',scrub:true}}));
+gsap.to('.lines i',{scaleY:1,duration:1.6,ease:'expo.inOut',stagger:.12,scrollTrigger:{trigger:'#final',start:'top 75%'}});
+gsap.from('#final .logo',{letterSpacing:'.5em',opacity:0,duration:1.6,ease:'expo.out',scrollTrigger:{trigger:'#final',start:'top 70%'}});
 
-// botões magnéticos + cursor
+// cursor e botões magnéticos
 const cur=document.querySelector('.cursor');
 addEventListener('mousemove',e=>gsap.to(cur,{x:e.clientX,y:e.clientY,duration:.25,ease:'power3.out'}));
-document.querySelectorAll('a,.item').forEach(el=>{el.addEventListener('mouseenter',()=>cur.classList.add('big'));el.addEventListener('mouseleave',()=>cur.classList.remove('big'))});
+document.querySelectorAll('a').forEach(el=>{el.addEventListener('mouseenter',()=>cur.classList.add('big'));el.addEventListener('mouseleave',()=>cur.classList.remove('big'))});
 document.querySelectorAll('[data-magnetic]').forEach(b=>{
   b.addEventListener('mousemove',e=>{const r=b.getBoundingClientRect();gsap.to(b,{x:(e.clientX-r.left-r.width/2)*.3,y:(e.clientY-r.top-r.height/2)*.4,duration:.4,ease:'power3.out'})});
   b.addEventListener('mouseleave',()=>gsap.to(b,{x:0,y:0,duration:.7,ease:'elastic.out(1,.4)'}));
